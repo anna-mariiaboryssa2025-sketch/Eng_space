@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Кабінет учня · English Space</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="student.css">
+  <script src="student.js" defer></script>
+</head>
+<body class="student">
+  <aside class="student-sidebar">
+    <a class="logo student-logo" href="index.html">english <br>space<span>.</span></a>
+    <nav class="student-nav" aria-label="Кабінет учня">
+      <a href="#lessons" aria-current="page"><svg class="icon calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v5m8-5v5M2 9h20 M6 4h12a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8a4 4 0 0 1 4-4Z"/></svg>Мої заняття</a>
+      <a href="#homework"><svg class="icon clipboard" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4H6a3 3 0 0 0-3 3v12a3 3 0 0 0 3 3h12a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3h-2 M10 2h4a2 2 0 0 1 0 4h-4a2 2 0 0 1 0-4Z M8 14l2.5 2.5L16 11"/></svg>Домашні завдання</a>
+      <a href="#materials"><svg class="icon layers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m1.5 7 10.5-4.5L22.5 7 12 11.5 1.5 7Zm5.5 2.4L1.5 12 12 16.5 22.5 12 17 9.4m-10 5L1.5 17 12 21.5 22.5 17 17 14.4"/></svg>Матеріали</a>
+      <a href="index.html"><svg class="icon house" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5V18a4 4 0 0 0 4 4h10a4 4 0 0 0 4-4v-7.5a3 3 0 0 0-1-2.2L14 2.9a3 3 0 0 0-4 0L4 8.3a3 3 0 0 0-1 2.2ZM9 22v-6a1.5 1.5 0 0 1 1.5-1.5h3A1.5 1.5 0 0 1 15 16v6"/></svg>На головну</a>
+    </nav>
+  </aside>
+  <main class="student-main">
+    <section id="lessons" class="student-view" aria-labelledby="lessons-title">
+      <h1 class="greeting">Hello, Єво!</h1>
+      <h2 id="lessons-title">Мої заняття</h2>
+      <article class="student-card lesson">
+        <div class="lesson-copy">
+          <h3>Найближчий урок</h3>
+          <p class="lesson-topic" lang="en">Present Continuous</p>
+          <p class="lesson-time"><svg class="icon calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v5m8-5v5M2 9h20 M6 4h12a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8a4 4 0 0 1 4-4Z"/></svg>Вівторок · 16:00</p>
+          <button class="button" id="join-lesson" type="button">Приєднатися до уроку</button>
+        </div>
+        <span class="lesson-orbit first" aria-hidden="true"></span>
+        <span class="lesson-orbit second" aria-hidden="true"></span>
+        <svg class="lesson-star" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 1.5 20 12 30.5 16 20 20 16 30.5 12 20 1.5 16 12 12Z" fill="currentColor" stroke="#555dd0" stroke-linejoin="round"/></svg>
+      </article>
+
+      <div class="student-cards">
+        <article class="student-card">
+          <h3>Домашнє завдання</h3>
+          <div class="assignment-summary">
+            <span class="icon-tile" aria-hidden="true"><svg class="icon document" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Zm7 0v5a1 1 0 0 0 1 1h5M8 13h7m-7 4h7"/></svg></span>
+            <div><strong lang="en">Present Simple</strong><p class="muted">До п’ятниці</p></div>
+            <span class="status-pill" data-assignment-status>До виконання</span>
+          </div>
+          <a class="card-link" href="#homework">Відкрити завдання →</a>
+        </article>
+        <article class="student-card">
+          <h3>Матеріали</h3>
+          <a class="material-row" href="#words"><span class="icon-tile" aria-hidden="true"><svg class="icon book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5.5C9 3 5 3 2 4.5v15c3-1.5 7-1.5 10 1 3-2.5 7-2.5 10-1v-15C19 3 15 3 12 5.5Zm0 0v15"/></svg></span>Слова з уроку<span class="chevron" aria-hidden="true">›</span></a>
+          <a class="material-row" href="#grammar"><span class="icon-tile" aria-hidden="true"><svg class="icon document" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2h8l5 5v13a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Zm7 0v5a1 1 0 0 0 1 1h5M8 13h7m-7 4h7"/></svg></span>Граматика й вправи<span class="chevron" aria-hidden="true">›</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section id="homework" class="student-view" aria-labelledby="homework-title" hidden>
+      <a class="back-link" href="#lessons">← Мої заняття</a>
+      <h1 id="homework-title">Домашнє завдання</h1>
+      <article class="student-card content-card">
+        <h2 lang="en">Present Simple</h2>
+        <p class="muted">До п’ятниці · <span class="status-pill" data-assignment-status>До виконання</span></p>
+        <p>Розкрий дужки й запиши повні речення.</p>
+        <ol lang="en">
+          <li>She (study) English every day.</li>
+          <li>We (not watch) TV on Mondays.</li>
+          <li>(he / play) football after school?</li>
+        </ol>
+        <details><summary>Перевірити себе</summary>
+          <ol lang="en"><li>She studies English every day.</li><li>We don’t watch TV on Mondays.</li><li>Does he play football after school?</li></ol>
+        </details>
+        <button type="button" class="button" id="toggle-assignment">Позначити як виконане</button>
+        <p id="assignment-feedback" class="muted" role="status"></p>
+      </article>
+    </section>
+
+    <section id="materials" class="student-view" aria-labelledby="materials-title" hidden>
+      <a class="back-link" href="#lessons">← Мої заняття</a>
+      <h1 id="materials-title">Матеріали</h1>
+      <article class="student-card content-card" id="words">
+        <h2>Слова з уроку</h2>
+        <ul><li><strong lang="en">right now</strong> — просто зараз</li><li><strong lang="en">at the moment</strong> — зараз, у цей момент</li><li><strong lang="en">look for</strong> — шукати</li></ul>
+      </article>
+      <article class="student-card content-card" id="grammar">
+        <h2>Граматика й вправи</h2>
+        <p><strong lang="en">Present Continuous</strong> описує дії, які відбуваються зараз. Формула — <strong lang="en">am / is / are + дієслово з -ing</strong>.</p>
+        <p lang="en">I am reading. She is studying. They are playing.</p>
+        <p>Подивись довкола й напиши три речення про те, що люди роблять зараз.</p>
+      </article>
+    </section>
+  </main>
+  <dialog id="lesson-dialog" aria-labelledby="lesson-dialog-title">
+    <form method="dialog">
+      <div class="dialog-head">
+        <h2 id="lesson-dialog-title">Онлайн-урок</h2>
+        <button class="close" aria-label="Закрити">×</button>
+      </div>
+      <p>Це демо-кабінет. Посилання на онлайн-урок ще не додано.</p>
+    </form>
+  </dialog>
+</body>
+</html>
